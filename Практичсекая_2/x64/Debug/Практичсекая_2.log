@@ -1,0 +1,3 @@
+﻿  Практичсекая_2.cpp
+C:\Users\joergen\source\repos\Практичсекая_2\Практичсекая_2\Практичсекая_2.cpp(11,15): warning C4244: аргумент: преобразование "time_t" в "unsigned int", возможна потеря данных
+  Практичсекая_2.vcxproj -> C:\Users\joergen\source\repos\Практичсекая_2\x64\Debug\Практичсекая_2.exe
